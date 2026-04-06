@@ -1,0 +1,79 @@
+/* ngatur font dan background abu-abu biar kotak formnya kelihatan putih sendiri */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f9fc; 
+    padding: 20px;
+}
+
+/* ini styling buat kotak pembungkus utamanya */
+.kotak-form {
+    background-color: #ffffff;
+    max-width: 500px; /* lebarnya ditahan biar ga melar semonitor */
+    margin: 0 auto; /* mantra wajib buat nengahin posisi div secara horizontal */
+    padding: 30px;
+    border-radius: 8px; /* ujungnya ditumpulin dikit */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05); /* kasih bayangan tipis banget biar estetik */
+}
+
+/* ngatur teks judul di paling atas */
+.judul {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 30px;
+    color: #333;
+    font-weight: normal; /* biar ga ketebalan judulnya */
+}
+
+/* ngatur jarak antar isian biar ga mepet-mepet */
+.grup-input {
+    margin-bottom: 20px;
+}
+
+/* label (judul inputan) dibikin block biar otomatis posisinya di atas kotak input */
+.grup-input label {
+    display: block;
+    margin-bottom: 8px;
+    color: #555;
+    font-size: 14px;
+}
+
+/* khusus label buat radio button, kita balikin jadi inline biar posisinya nyamping, ga ke bawah */
+.grup-input label.label-sebaris {
+    display: inline;
+    margin-bottom: 0;
+}
+
+/* ngatur semua kotak isian teks dan dropdown sekaligus biar rapi */
+.grup-input input[type="text"],
+.grup-input textarea,
+.grup-input select {
+    width: 100%; /* kotaknya dibuat full dari ujung kiri ke kanan batas div */
+    padding: 10px;
+    border: 1px solid #dcdcdc; /* warna garis pinggirnya abu-abu muda */
+    border-radius: 4px;
+    box-sizing: border-box; /* ini penting biar padding ga ngerusak lebar 100% tadi */
+    font-family: Arial, sans-serif; /* biar font di textarea ga ganti ke monospace */
+}
+
+/* ngatur jarak radio button sama teks di sebelahnya biar ga terlalu nempel */
+.grup-input input[type="radio"] {
+    margin-right: 8px;
+    margin-top: 10px; /* ngasih jarak antar baris Laki-laki dan Perempuan */
+}
+
+/* styling khusus buat tombol Tambah */
+.tombol-biru {
+    background-color: #0d6efd; /* warna birunya disamain kayak referensi */
+    color: white;
+    padding: 10px 25px;
+    border: none; /* ngilangin garis pinggir bawaan browser */
+    border-radius: 4px;
+    cursor: pointer; /* kursor jadi icon jari pas di-hover */
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+/* bikin efek birunya agak gelap pas tombolnya disorot kursor */
+.tombol-biru:hover {
+    background-color: #0b5ed7;
+}

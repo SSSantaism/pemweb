@@ -1,0 +1,92 @@
+/* ngatur styling dasar se-halaman full */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6; /* ngasih jarak antar baris teks biar enak dibaca */
+    color: #4a4a4a;
+    background-color: #f4f4f4; /* warna abu-abu buat background luar area kertas */
+    margin: 0;
+    padding: 20px;
+}
+
+/* ini styling buat wadah utamanya (si kertas putih) */
+.kertas-dokumen {
+    max-width: 800px; /* dibatesin lebarnya biar ga melebar jelek kalau di monitor gede */
+    margin: 0 auto; /* jurus sakti buat nengahin posisi div ke tengah layar */
+    background-color: #ffffff;
+    padding: 50px;
+    border-radius: 8px; /* ujung kertas dibikin agak melengkung dikit */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* ngasih efek bayangan tipis biar kertasnya kelihatan timbul */
+}
+
+.bagian-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.label-kategori {
+    font-size: 14px;
+    color: #666;
+}
+
+.judul-utama {
+    color: #0b132b;
+    font-size: 38px;
+    margin: 10px 0;
+    font-weight: 800; /* bikin judulnya extra tebal */
+}
+
+.info-penulis {
+    font-size: 14px;
+    color: #888;
+}
+
+h3 {
+    color: #333;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+ol {
+    margin-top: 0;
+    padding-left: 25px; /* ngedorong list angkanya agak ke kanan biar rapi */
+}
+
+ol li a {
+    color: #4da6ff;
+    text-decoration: none; /* ngilangin garis bawah bawaan dari link */
+}
+
+/* pas link di daftar isi disorot kursor, garis bawahnya baru muncul */
+ol li a:hover {
+    text-decoration: underline; 
+}
+
+h2 {
+    color: #333;
+    font-size: 24px;
+    margin-top: 35px;
+    margin-bottom: 15px;
+}
+
+p {
+    margin-bottom: 15px;
+    text-align: justify; /* bikin teks rata kiri kanan ala makalah beneran */
+    font-size: 15px;
+}
+
+/* ini cara buat bikin huruf S di awal paragraf jadi gede ala majalah/koran */
+.huruf-awal-besar {
+    font-size: 48px;
+    font-weight: bold;
+    color: #0b132b;
+    float: left; /* nyuruh hurufnya nyender ke kiri biar sisa kalimat ngebungkus dia */
+    line-height: 0.8; 
+    margin-right: 8px;
+    margin-top: 4px;
+}
+
+.kutipan-sumber {
+    font-size: 13px;
+    color: #999;
+    margin-top: 5px;
+}

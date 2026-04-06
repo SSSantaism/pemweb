@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>kalkulator spread operator</title>
+</head>
+<body>
+    <h2>kalkulator sakti</h2>
+
+    <label for="input_angka">masukin angka (pisahin pake koma):</label><br>
+    <input type="text" id="input_angka" placeholder="contoh: 10, 5, 2" size="30">
+
+    <br><br>
+
+    <label for="pilih_operator">pilih operator:</label>
+    <select id="pilih_operator">
+        <option value="+">tambah (+)</option>
+        <option value="-">kurang (-)</option>
+        <option value="*">kali (*)</option>
+        <option value="/">bagi (/)</option>
+        <option value="%">modulus (%)</option>
+    </select>
+
+    <br><br>
+
+    <button id="btn_hitung">hitung!</button>
+
+    <p>hasil perhitungan: <b id="tempat_hasil_kalkulator"></b></p>
+
+    <script src="kalkulator.js"></script>
+</body>
+</html>

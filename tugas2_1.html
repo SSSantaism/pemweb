@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Pendaftaran Mahasiswa Baru</title>
+    
+    <link rel="stylesheet" href="duasatu.css">
+</head>
+<body>
+
+    <div class="kotak-form">
+        <h2 class="judul">Pendaftaran Mahasiswa Baru</h2>
+
+        <form action="#">
+            
+            <div class="grup-input">
+                <label>NPM (Nomor Pokok Mahasiswa)</label>
+                <input type="text" name="npm" placeholder="Contoh: 2410631170089">
+            </div>
+
+            <div class="grup-input">
+                <label>Nama Lengkap</label>
+                <input type="text" name="nama" placeholder="Contoh: Muhammad Fikri">
+            </div>
+
+            <div class="grup-input">
+                <label>Alamat</label>
+                <textarea name="alamat" rows="4" placeholder="Contoh: Telukjambe, Karawang"></textarea>
+            </div>
+
+            <div class="grup-input">
+                <label>Jenis Kelamin</label>
+                <input type="radio" id="laki" name="gender" value="Laki-Laki">
+                <label for="laki" class="label-sebaris">Laki-Laki</label>
+                
+                <br>
+                
+                <input type="radio" id="perempuan" name="gender" value="Perempuan" checked>
+                <label for="perempuan" class="label-sebaris">Perempuan</label>
+            </div>
+
+            <div class="grup-input">
+                <label>Program Studi</label>
+                <select name="prodi">
+                    <option value="Teknik Informatika">Teknik Informatika</option>
+                    <option value="Sistem Informasi">Sistem Informasi</option>
+                </select>
+            </div>
+
+            <button type="submit" class="tombol-biru">Tambah</button>
+
+        </form>
+    </div>
+
+</body>
+</html>

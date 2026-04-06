@@ -1,0 +1,32 @@
+/* ngatur jarak dasar aja biar ga terlalu nempel ke ujung browser */
+body {
+    padding: 20px;
+    background-color: #ffffff;
+}
+
+/* nah ini styling buat wadah galerinya */
+.galeri-buah {
+    /* grid ini jurus paling gampang buat bikin layout kotak-kotak tanpa ribet ngitung persentase lebar */
+    display: grid;
+    
+    /* ini artinya kita nyuruh bikin 3 kolom ke samping, ukurannya dibagi sama rata (1 fraction) */
+    grid-template-columns: 1fr 1fr 1fr;
+    
+    /* ngasih jarak atau celah antar foto biar ada spasi putihnya, kayak di contoh soal */
+    gap: 10px;
+    
+    /* lebarnya dibatesin aja biar ukurannya pas dan ga pecah kalau dibuka di layar gede */
+    max-width: 600px;
+}
+
+/* styling ini bakal nerap ke semua tag <img> yang ada di dalem galeri-buah */
+.galeri-buah img {
+    /* fotonya disuruh menuhin lebar kolom gridnya */
+    width: 100%;
+    
+    /* ini bikin kotaknya selalu persegi sempurna (rasio 1 banding 1) */
+    aspect-ratio: 1 / 1;
+    
+    /* biar kalau ukuran foto asli dari gugelnya persegi panjang, dia ga bakal ketarik jadi gepeng, tapi di-crop tengahnya aja */
+    object-fit: cover;
+}

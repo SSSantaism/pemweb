@@ -1,0 +1,49 @@
+/* ngatur font dasar halaman */
+body {
+    font-family: Arial, sans-serif;
+    color: #333; /* warna teks abu-abu gelap */
+    padding: 20px;
+}
+
+/* ini penting buat tabel yang panjang banget ke samping. 
+   kalau dibuka di HP, dia bakal nambahin scrollbar horizontal khusus buat tabelnya aja, 
+   jadi webnya nggak rusak atau melar ke pinggir */
+.wadah-tabel {
+    overflow-x: auto; 
+}
+
+.judul-tabel {
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: normal; /* judulnya dibikin ga terlalu tebal */
+    font-size: 24px;
+}
+
+/* ngerapihin jarak tabel ke tengah layar secara otomatis */
+table {
+    margin: 0 auto; 
+    border-collapse: collapse; /* MANTRA WAJIB: biar garis antar kotak nyatu dan ga keliatan dobel */
+    background-color: #fff;
+}
+
+/* th (table header) dan td (table data) kita kasih styling barengan biar seragam */
+th, td {
+    border: 1px solid #e0e0e0; /* warna garis tabelnya abu-abu terang */
+    padding: 10px 12px; /* ngatur jarak teks sama garis kotak */
+    text-align: center; /* semua teks defaultnya kita taruh di tengah */
+    font-size: 14px;
+}
+
+/* khusus bagian kepala tabel kita tebelin sedikit teksnya */
+th {
+    font-weight: bold;
+    color: #2c3e50; 
+}
+
+/* nah, khusus buat kolom "Nama Lengkap", di gambar contohnya kan dia rata kiri. 
+   jadi kita timpa aturan text-align-nya khusus buat class ini aja */
+td.teks-kiri {
+    text-align: left;
+    white-space: nowrap; /* biar nama orangnya ga kepotong ke bawah kalau kepanjangan */
+}
+
